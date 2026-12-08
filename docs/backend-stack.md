@@ -157,7 +157,7 @@ One Supabase project is enough to start. Use separate projects (or branches) for
 | Table | Stores |
 | --- | --- |
 | `authors` | Author name, bio, avatar path |
-| `books` | Title, description, genre, rating, price, format, cover/pdf paths, premium flag, publish state, file size, colors, tags |
+| `books` | Title, description, genre, rating, price, format, cover/pdf paths, premium flag, publish state, file size, colors, tags, **language** (`urdu` \| `english` \| `arabic`) |)
 | `categories` | Explore categories (label, slug, accents, icon key) |
 | `book_categories` | Many-to-many book ↔ category |
 | `collections` | Hero carousel, curated shelves |
